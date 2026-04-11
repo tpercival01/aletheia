@@ -1,5 +1,7 @@
 # Aletheia
 
+Link to PDF of paper: https://drive.google.com/file/d/1qXs36toaecWxzx7S2OBXLHUG5voLVPHB/view?usp=sharing
+
 ## Introduction
 
 As Generative AI (GAI) becomes increasingly sophisticated, distinguishing between human and synthetic text has become a critical challenge for digital literacy. Aletheia is a privacy-preserving Chrome Extension and educational framework designed to detect AI-generated text in real-time.
